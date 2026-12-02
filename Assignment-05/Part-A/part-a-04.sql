@@ -55,7 +55,7 @@ ORDER BY orders DESC;
 
 --Results -- Friday is the busiest day of the week, followed by Saturday and Thursday.
 
---weekday_num	weekday	orders
+weekday_num	weekday	orders
 5	Friday	1073
 6	Saturday	1039
 4	Thursday	839
